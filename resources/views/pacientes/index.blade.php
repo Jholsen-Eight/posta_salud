@@ -15,7 +15,7 @@
     </form>
 
     <p>
-        <a href="{{ route('pacientes.create') }}" role="button">+ Registrar paciente</a>
+        <a href="{{ route('pacientes.create') }}" role="button">+ Nuevo paciente</a>
     </p>
 
     <table>
