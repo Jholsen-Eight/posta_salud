@@ -17,3 +17,23 @@ Proyecto integrador de DSI406 Tecnología Backend (Laravel + PostgreSQL).
 8. php artisan serve
 
 Autor: Jolsen Americo Quispe Quispe
+
+
+## Cuentas de prueba (contraseña: `password`)
+
+| Rol | Correo |
+|-----|--------|
+| Administrador | `admin@posta.test` |
+| Personal médico | `medico@posta.test` |
+| Recepción | `recepcion@posta.test` |
+
+## Matriz de permisos por rol
+
+| Acción | Administrador | Personal médico | Recepción |
+|--------|:-------------:|:---------------:|:---------:|
+| Iniciar y cerrar sesión | ✔ | ✔ | ✔ |
+| Listar y ver pacientes | ✔ | ✔ | ✔ |
+| Registrar y editar pacientes | ✔ | ✖ | ✔ |
+| Eliminar pacientes | ✔ | ✖ | ✖ |
+| Gestionar personal médico | ✔ | ✖ | ✖ |
+| Gestionar usuarios y roles | ✔ | ✖ | ✖ |
