@@ -26,5 +26,23 @@ class DatabaseSeeder extends Seeder
 
         PersonalMedico::factory(4)->create(['activo' => true]);
         PersonalMedico::factory()->create(['activo' => false]);
+
+
+        User::firstOrCreate(
+            ['email' => 'admin@posta.test'],
+            [
+                'name'     => 'Administrador',
+                'password' => 'password',
+                'rol'      => 'administrador',
+            ]
+        );
+        User::firstOrCreate(
+            ['email' => 'recepcion@posta.test'],
+            [
+                'name'     => 'Recepción',
+                'password' => 'password',
+                'rol'      => 'recepcion',
+            ]
+        );
     }
 }
