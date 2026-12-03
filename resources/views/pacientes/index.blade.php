@@ -14,9 +14,10 @@
         <button type="submit">Buscar</button>
     </form>
 
-    <p>
+
+    @if (auth()->user()->tieneRol('administrador', 'recepcion'))
         <a href="{{ route('pacientes.create') }}" role="button">+ Nuevo paciente</a>
-    </p>
+    @endif
 
     <table>
         <thead>
